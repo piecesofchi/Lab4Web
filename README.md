@@ -49,6 +49,11 @@ Buat file baru bernama **`lab4_box.html`**, lalu tambahkan kode berikut:
 
 <img width="960" height="600" alt="a" src="https://github.com/user-attachments/assets/9f6cccc5-79c4-4243-b454-18c0d75a765a" />
 
+
+---
+
+
+
 ## Langkah 2: Membuat Layout Sederhana
 Buat folder baru bernama lab4_layout, lalu di dalamnya buat file home.html dan style.css.
 
