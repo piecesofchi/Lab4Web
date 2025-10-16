@@ -3,7 +3,7 @@
 
 ---
 
-## Langkah 1: Membuat Box Element
+# Langkah 1: Membuat Box Element
 Buat file baru bernama **`lab4_box.html`**, lalu tambahkan kode berikut:
 
     ```html
@@ -52,7 +52,7 @@ Buat file baru bernama **`lab4_box.html`**, lalu tambahkan kode berikut:
 
 ---
 
-## Langkah 2: Membuat Layout Sederhana
+# Langkah 2: Membuat Layout Sederhana
 Buat folder baru bernama lab4_layout, lalu di dalamnya buat file home.html dan style.css.
 
     <!DOCTYPE html>
@@ -144,7 +144,7 @@ Buat folder baru bernama lab4_layout, lalu di dalamnya buat file home.html dan s
     </body>
     </html>
 
-# Kode CSS Style
+## Kode CSS Style
 
     /* import google font */ 
     @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400;1,600;1,700;1,800&display=swap'); 
@@ -357,11 +357,11 @@ Buat folder baru bernama lab4_layout, lalu di dalamnya buat file home.html dan s
         float: right; 
     }
 
-# Halaman Home
+### Halaman Home
 <img width="960" height="600" alt="home1" src="https://github.com/user-attachments/assets/668a46a4-14db-43e0-84fd-ff2f5da56cf6" />
 <img width="959" height="299" alt="home2" src="https://github.com/user-attachments/assets/f32d434e-f321-4abf-84a9-b96c20c5a6e2" />
 
-# Halaman Artikel
+#### Halaman Artikel
 <img width="960" height="600" alt="artikel" src="https://github.com/user-attachments/assets/5d6069aa-d808-4496-ab5e-e93c02feb67a" />
 
 
@@ -369,7 +369,7 @@ Buat folder baru bernama lab4_layout, lalu di dalamnya buat file home.html dan s
 ---
 
 
-## Langkah #: Menambahkan Layout About
+# Langkah #: Menambahkan Layout About
 Tambahkan file about.html di folder lab4_layout berisi layout deskripsi dan portfolio sederhana.
 
     <!DOCTYPE html>
@@ -420,7 +420,7 @@ Tambahkan file about.html di folder lab4_layout berisi layout deskripsi dan port
 
 ---
 
-## Langkah 4: Menambahkan Layout Kontak
+# Langkah 4: Menambahkan Layout Kontak
 Tambahkan file kontak.html di folder lab4_layout berisi form isian nama, email, dan pesan.
 
     <!DOCTYPE html>
@@ -476,7 +476,7 @@ Tambahkan file kontak.html di folder lab4_layout berisi form isian nama, email, 
 ---
 
 
-✅ Hasil Akhir
+# Hasil Akhir
 
 Tampilan akhir menunjukkan web layout sederhana dengan:
 
